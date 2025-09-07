@@ -1,0 +1,356 @@
+
+/* navbar */
+/* style.css */
+
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+     
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #2e3192,#1bffff);
+  padding: 0.8rem 2rem;
+  color: #ffffff;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #ffffff;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #bf1515;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 25px;
+  background: #fff;
+  margin: 4px 0;
+  border-radius: 2px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color:#457b9d;
+    flex-direction: column;
+    width: 100%;
+    display: none;
+    padding: 1rem 0;
+   
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
+.logo img {
+  height: 60px; /* Try 100px if you want it even larger */
+  width: auto;
+  vertical-align: middle;
+}
+/* body content */
+.product-showcase {
+  padding: 2rem;
+  background: #ffffff;;
+  font-family: 'Segoe UI', sans-serif;
+   background-image: url('technology-background-design-in-white-color-free-vector.jpg'); /* Optional background image */
+  background-size: cover;
+  background-position: center;
+}
+
+.product-showcase h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  color: #333;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.product-card h3 {
+  font-size: 1.2rem;
+  color: #222;
+  margin-bottom: 0.5rem;
+}
+
+.rating {
+  font-size: 1rem;
+  color: #f39c12;
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.btn-affiliate {
+  display: inline-block;
+  background: #ff9900;
+  color: #ffffff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn-affiliate:hover {
+  background: #e68a00;
+}
+
+.featured-product {
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.featured-product h1 {
+  font-size: 48px;
+  font-weight: bold;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #f32170, #ff6b08, #cf23cf, #eedd44);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+.featured-product p {
+  font-size: 1.2rem;
+  color: #000000;
+  margin-bottom: 2rem;
+}
+/* explore deals button */
+
+.explore-deals-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #ff9900, #ff5e62);
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.explore-deals-btn:hover {
+  background: linear-gradient(135deg, #ff5e62, #ff9900);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* bar under nav */
+
+.product-bar {
+  background: #fff;
+  border-bottom: 2px solid #eee;
+  padding: 0.5rem 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.product-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.product-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.product-links li a:hover {
+  background: #ff9900;
+  color: #fff;
+}
+
+/* footer section */
+
+.site-footer {
+  background: #1c1c1c;
+  color: #ccc;
+  padding: 2rem 1rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-about,
+.footer-links,
+.footer-contact {
+  flex: 1 1 250px;
+}
+
+.site-footer h3,
+.site-footer h4 {
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links ul li a,
+.footer-contact a {
+  color: #ff9900;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover,
+.footer-contact a:hover {
+  color: #fff;
+}
+
+.social-icons a {
+  margin-right: 1rem;
+  color: #ff9900;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #aaa;
+  border-top: 1px solid #333;
+  padding-top: 1rem;
+}
+
+
+/* Product Bar Styling */
+/* CSS */
+.dropdown{
+  padding: 20px;
+}
+section.main-content{
+  background-image: url('66c0507686037deb16965a01_about-us-bg-img.jpg');
+}
+
+/* Custom Navbar Styling */
+.custom-navbar {
+  background: linear-gradient(135deg, #2e3192,#1bffff );
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.custom-navbar .nav-link {
+  color: #ffffff;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+  background-color: #ffffff;
+  color: #007bff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.custom-navbar .btn-light {
+  transition: all 0.3s ease;
+}
+
+.custom-navbar .btn-light:hover {
+  background-color: #e2e6ea;
+  color: #0056b3;
+}
+.bg-gradient {
+  background: linear-gradient(90deg, #2E3192, #1BFFFF); /* Ocean Blue */
+}
+.dropdown-item:hover {
+  background-color: #14d6cf;
+  color: #ff5e62;
+  font-weight: 500;
+}

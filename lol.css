@@ -1,0 +1,278 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(to right, #004e92, #000428);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.tagline {
+  font-size: 1.1em;
+  margin-top: 5px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+.image-preview img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.specs ul {
+  list-style: none;
+  padding: 0;
+}
+
+.specs li {
+  background: #fff;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-left: 5px solid #004e92;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.specs li:hover {
+  background: #e0f7fa;
+  border-left-width: 2rem;
+}
+
+.cta {
+  margin-top: 20px;
+}
+
+.cta button {
+  background: #004e92;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.cta p{
+  color: #090909;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #222;
+  color: #ccc;
+}
+/* nav bar */
+
+/* Custom Navbar Styling */
+.custom-navbar {
+  background: linear-gradient(135deg, #2e3192,#1bffff );
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.custom-navbar .nav-link {
+  color: #ffffff;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+  background-color: #ffffff;
+  color: #007bff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.custom-navbar .btn-light {
+  transition: all 0.3s ease;
+}
+
+.custom-navbar .btn-light:hover {
+  background-color: #e2e6ea;
+  color: #0056b3;
+}
+.bg-gradient {
+  background: linear-gradient(90deg, #2E3192, #1BFFFF); /* Ocean Blue */
+}
+.dropdown-item:hover {
+  background-color: #14d6cf;
+  color: #ff5e62;
+  font-weight: 500;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #2e3192,#1bffff);
+  padding: 0.8rem 2rem;
+  color: #ffffff;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #ffffff;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #bf1515;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 25px;
+  background: #fff;
+  margin: 4px 0;
+  border-radius: 2px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color:#457b9d;
+    flex-direction: column;
+    width: 100%;
+    display: none;
+    padding: 1rem 0;
+   
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
+.logo img {
+  height: 60px; /* Try 100px if you want it even larger */
+  width: auto;
+  vertical-align: middle;
+}
+/* footer section */
+
+.site-footer {
+  background: #1c1c1c;
+  color: #ccc;
+  padding: 2rem 1rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-about,
+.footer-links,
+.footer-contact {
+  flex: 1 1 250px;
+}
+
+.site-footer h3,
+.site-footer h4 {
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links ul li a,
+.footer-contact a {
+  color: #ff9900;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover,
+.footer-contact a:hover {
+  color: #fff;
+}
+
+.social-icons a {
+  margin-right: 1rem;
+  color: #ff9900;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #aaa;
+  border-top: 1px solid #333;
+  padding-top: 1rem;
+}
+
+.cba button{
+    background: linear-gradient(45deg, #FFD700 0%, #FFA500 50%, #FF6347 100%); /* Gold to Orange to Tomato, at a 45-degree angle */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-left: 20px;
+  color: white;
+}
+.cba button a{
+  color: white;
+  text-decoration: none;
+}
+.cba button:hover{
+  background:linear-gradient(45deg, #ff6347, #ffa500, #ffd700); /* Tomato to Orange to Gold, at a 45-degree angle */
+  color: white;
+}
+/* .my-element {
+  background: linear-gradient(to right, #FF0000, #0000FF); /* Red to Blue, left to right */
+
+
+/* .another-element {
+  background: linear-gradient(45deg, #FFD700 0%, #FFA500 50%, #FF6347 100%); /* Gold to Orange to Tomato, at a 45-degree angle */  

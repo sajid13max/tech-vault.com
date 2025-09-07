@@ -1,0 +1,55 @@
+/* Review Card Styling */
+.review-card {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #f9f9ff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.review-card h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.rating {
+  font-size: 1.2em;
+  color: #f39c12;
+  margin-bottom: 10px;
+}
+
+.summary {
+  font-size: 1em;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.pros-cons li {
+  margin-bottom: 8px;
+  font-size: 0.95em;
+}
+
+.cta a {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #0078D4;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.cta a:hover {
+  background: #005ea2;
+}
+img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+ol{
+  border: #005ea2 solid 2px;
+}
